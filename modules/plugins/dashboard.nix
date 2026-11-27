@@ -16,6 +16,9 @@
           # Leave room for the keys on short terminals.
           enabled.__raw = "function() return vim.o.lines >= 41 end";
         }
+        # Always-present item: snacks' layout() calls math.max() over the panes
+        # and errors when every section is disabled (e.g. short terminals).
+        { text = ""; }
       ];
     };
   };
